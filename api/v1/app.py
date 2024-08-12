@@ -1,5 +1,8 @@
 #!/usr/bin/python3
 """ Flask Application """
+import utils.http_session
+import utils.transport
+import utils.session
 from models import storage
 from api.v1.views import app_views
 from os import environ
